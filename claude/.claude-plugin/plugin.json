@@ -18,6 +18,6 @@
     "visual-collaboration",
     "diagramming"
   ],
-  "icon": "./assets/mural-logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "mcpServers": "./.mcp.json"
 }
